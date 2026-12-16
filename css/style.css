@@ -99,11 +99,21 @@ body {
 }
 .lang-btn:hover, .lang-btn:focus-visible { background: var(--ink); color: var(--paper); outline: none; }
 @media (max-width: 760px) {
-  .brand { display: none; }
-  .topbar-in { gap: 12px; }
-  .topbar nav { margin-left: 0; gap: 16px; }
+  .topbar-in { height: auto; flex-wrap: wrap; padding-top: 8px; padding-bottom: 0; gap: 6px 10px; }
+  .brand { flex: 1; font-size: 14px; }
+  .topbar nav {
+    order: 3;
+    flex: 0 0 100%;
+    margin-left: 0;
+    gap: 18px;
+    padding: 4px 32px 6px 0;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+  }
+  section[id], .hero { scroll-margin-top: 100px; }
 }
 section[id], .hero { scroll-margin-top: 72px; }
+.about p { margin: 0; max-width: 64ch; font-size: 17px; color: var(--text2); }
 
 main { padding: 40px 0 64px; min-width: 0; }
 

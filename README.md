@@ -2,7 +2,7 @@
 
 Computer engineering student at Gazi University, graduating in June 2028. I'm looking for an internship or a junior software developer role.
 
-I like building things end to end and learning by writing them: a shell in C, a file integrity checker in Rust, a Reddit scraper in Python, a chatbot web app in TypeScript. I also run a small homelab on Proxmox.
+I like building things end to end and learning by writing them: a shell in C, a file integrity checker in Rust, a Reddit scraper in Python, a chatbot web app in React. I also run a small homelab on a few machines of my own.
 
 **Portfolio:** https://suatster.github.io/suatster/ (English and Turkish)  
 **LinkedIn:** https://www.linkedin.com/in/burak-suat-erman-276525331
@@ -11,11 +11,11 @@ I like building things end to end and learning by writing them: a shell in C, a 
 
 - A GeoClef2025 Kaggle entry for my data science course (CENG313)
 - An integrity checker in Rust, with a Perl companion script planned
-- Notology, an image upload app with two AI chatbots, which I want to deploy on my homelab
+- Notology, a note storage app where you photograph and upload your notes, with two AI chatbots, which I want to deploy on my homelab
 
 ## Projects
 
-- [Notology](https://github.com/suatster/notology-ai): web app for uploading images under your own account, with two AI chatbots, one for math and physics and one for venting
+- [Notology](https://github.com/suatster/notology-ai): web app for storing photos of your notes under your own account, with two AI chatbots, one for math and physics and one for venting
 - [Integrity Checker](https://github.com/suatster/integrity-checker): file integrity checker in Rust, built to learn the language
 - [Reddit Scraper](https://github.com/suatster/reddit_scraper): collects Reddit data into MongoDB, written in Python
 - [Torsh](https://github.com/suatster/torsh): a simple shell in C
@@ -26,7 +26,7 @@ I like building things end to end and learning by writing them: a shell in C, a 
 **Languages:** TypeScript, JavaScript, Python, Java, C, C#, Rust  
 **Web and backend:** Node.js, React, FastAPI  
 **Database:** PostgreSQL, MongoDB, SQLite  
-**Tools:** Git, Docker, Linux, Proxmox, Burp Suite
+**Tools:** Git, Docker, Linux, Proxmox, Burp Suite, Prometheus, Grafana
 
 ## Contact
 
