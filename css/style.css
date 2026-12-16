@@ -1,6 +1,6 @@
 /* Plan: pale cool paper, ink-black text, one signal-orange accent.
    Fixed index column on the left, projects as a numbered register.
-   Single light theme, by choice. */
+   Light and dark themes. */
 :root {
   --paper: #e9ecef;
   --panel: #f5f7f8;
@@ -11,6 +11,28 @@
   --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --body: "IBM Plex Sans", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --text2: #242a31;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode="light"]) {
+    --paper: #14171b;
+    --panel: #1c2026;
+    --ink: #e9ecef;
+    --muted: #9aa3ad;
+    --rule: #333a42;
+    --text2: #c9d0d7;
+    color-scheme: dark;
+  }
+}
+:root[data-mode="dark"] {
+  --paper: #14171b;
+  --panel: #1c2026;
+  --ink: #e9ecef;
+  --muted: #9aa3ad;
+  --rule: #333a42;
+  --text2: #c9d0d7;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -23,6 +45,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
 .lang-en .tr, .lang-tr .en { display: none; }
 
@@ -30,35 +53,57 @@ body {
   max-width: 1080px;
   margin: 0 auto;
   padding: 0 20px;
-  display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 48px;
 }
-@media (max-width: 760px) { .wrap { grid-template-columns: 1fr; gap: 24px; } }
 
-aside {
+.topbar {
   position: sticky;
   top: 0;
-  align-self: start;
-  padding-top: 40px;
+  z-index: 10;
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
   font-family: var(--mono);
   font-size: 13px;
-  color: var(--muted);
 }
-@media (max-width: 760px) { aside { position: static; padding-top: 24px; } }
-aside nav a { display: block; color: var(--muted); text-decoration: none; padding: 6px 0; border-top: 1px solid var(--rule); }
-aside nav a:hover, aside nav a:focus-visible { color: var(--ink); }
-aside nav a span { color: var(--accent); margin-right: 8px; }
+.topbar-in {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.brand {
+  font-family: var(--display);
+  font-stretch: 112%;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.topbar nav { display: flex; gap: 20px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+.topbar nav::-webkit-scrollbar { display: none; }
+.topbar nav a { color: var(--muted); text-decoration: none; white-space: nowrap; padding: 6px 0; }
+.topbar nav a:hover, .topbar nav a:focus-visible { color: var(--ink); outline: none; }
+.topbar nav i { font-style: normal; }
 .lang-btn {
-  margin-top: 24px;
+  flex: none;
   font: inherit;
   background: none;
   border: 1px solid var(--ink);
   color: var(--ink);
-  padding: 6px 10px;
+  padding: 5px 10px;
   cursor: pointer;
 }
 .lang-btn:hover, .lang-btn:focus-visible { background: var(--ink); color: var(--paper); outline: none; }
+@media (max-width: 760px) {
+  .brand { display: none; }
+  .topbar-in { gap: 12px; }
+  .topbar nav { margin-left: 0; gap: 16px; }
+}
+section[id], .hero { scroll-margin-top: 72px; }
 
 main { padding: 40px 0 64px; min-width: 0; }
 
@@ -107,7 +152,7 @@ h2 {
   margin: 0 0 6px;
   line-height: 1.2;
 }
-.register p { margin: 0 0 10px; max-width: 64ch; color: #242a31; }
+.register p { margin: 0 0 10px; max-width: 64ch; color: var(--text2); }
 .meta { font-family: var(--mono); font-size: 13px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
 .meta .status { color: var(--ink); }
 .meta .status.flag::before { content: "\25A0\00a0"; color: var(--accent); }

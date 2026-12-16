@@ -4,7 +4,7 @@ Computer engineering student at Gazi University, graduating in June 2028. I'm lo
 
 I like building things end to end and learning by writing them: a shell in C, a file integrity checker in Rust, a Reddit scraper in Python, a chatbot web app in TypeScript. I also run a small homelab on Proxmox.
 
-**Portfolio:** https://suatster.github.io/suatster/ (English and Turkish)
+**Portfolio:** https://suatster.github.io/suatster/ (English and Turkish)  
 **LinkedIn:** https://www.linkedin.com/in/burak-suat-erman-276525331
 
 ## What I'm working on
@@ -25,9 +25,12 @@ I like building things end to end and learning by writing them: a shell in C, a 
 
 **Languages:** TypeScript, JavaScript, Python, Java, C, C#, Rust  
 **Web and backend:** Node.js, React, FastAPI  
-**Data:** PostgreSQL, MongoDB, SQLite  
-**Tooling:** Git, Docker, Linux, Proxmox, Burp Suite
+**Database:** PostgreSQL, MongoDB, SQLite  
+**Tools:** Git, Docker, Linux, Proxmox, Burp Suite
 
-## About this repository
+## Contact
 
-It also holds the source of my portfolio site, which is plain HTML, CSS and JavaScript served by GitHub Pages.
+- LinkedIn: https://www.linkedin.com/in/burak-suat-erman-276525331
+- Portfolio: https://suatster.github.io/suatster/
+- GitHub: https://github.com/suatster
+- Email: buraksuaterman@gmail.com

@@ -6,26 +6,33 @@
 <title>Burak Suat Erman portfolio</title>
 <meta name="description" content="Portfolio of Burak Suat Erman, a Gazi University computer engineering student. Software projects in Rust, Java, C, Python and TypeScript. Available in English and Turkish.">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-mode",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="wrap">
-  <aside>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top">Burak Suat Erman</a>
     <nav>
-      <a href="#projects"><span>01</span><i class="en">Projects</i><i class="tr">Projeler</i></a>
-      <a href="#skills"><span>02</span><i class="en">Skills</i><i class="tr">Beceriler</i></a>
-      <a href="#education"><span>03</span><i class="en">Education</i><i class="tr">Eğitim</i></a>
-      <a href="#languages"><span>04</span><i class="en">Languages</i><i class="tr">Diller</i></a>
-      <a href="#contact"><span>05</span><i class="en">Contact</i><i class="tr">İletişim</i></a>
+      <a href="#projects"><i class="en">Projects</i><i class="tr">Projeler</i></a>
+      <a href="#skills"><i class="en">Skills</i><i class="tr">Beceriler</i></a>
+      <a href="#education"><i class="en">Education</i><i class="tr">Eğitim</i></a>
+      <a href="#achievements"><i class="en">Achievements</i><i class="tr">Başarılar</i></a>
+      <a href="#languages"><i class="en">Languages</i><i class="tr">Diller</i></a>
+      <a href="#contact"><i class="en">Contact</i><i class="tr">İletişim</i></a>
     </nav>
+    <button class="lang-btn" id="theme" type="button" aria-label="Toggle dark mode"><span class="en">Dark</span><span class="tr">Koyu</span></button>
     <button class="lang-btn" id="toggle" type="button" aria-label="Switch language">Türkçe</button>
-  </aside>
+  </div>
+</header>
+
+<div class="wrap">
 
   <main>
-    <header class="hero">
+    <header class="hero" id="top">
       <h1>Burak<br>Suat Erman</h1>
       <p class="role">
         <span class="en"><strong>Computer engineering student</strong>, Gazi University. Looking for an internship or junior software developer role.</span>
@@ -138,22 +145,26 @@
           <p>TypeScript, JavaScript, Python, Java, C, C#, Rust, HTML5</p>
         </div>
         <div>
-          <h4><span class="en">Tools</span><span class="tr">Araçlar</span></h4>
-          <p>Node.js, React.js, FastAPI, Git, Docker</p>
-          <p>Linux: Ubuntu, Debian, Fedora, Arch, Alpine, Kali, Tails, Qubes OS</p>
-          <p>Databases: PostgreSQL, MongoDB, SQLite</p>
+          <h4><span class="en">Web and backend</span><span class="tr">Web ve arka uç</span></h4>
+          <p>Node.js, React.js, FastAPI</p>
         </div>
         <div>
-          <h4><span class="en">Core</span><span class="tr">Temel</span></h4>
-          <p><span class="en">Data structures, OOP, software development</span><span class="tr">Veri yapıları, nesne yönelimli programlama, yazılım geliştirme</span></p>
+          <h4><span class="en">Database</span><span class="tr">Veritabanı</span></h4>
+          <p>PostgreSQL, MongoDB, SQLite</p>
+        </div>
+        <div>
+          <h4><span class="en">Tools</span><span class="tr">Araçlar</span></h4>
+          <p>Git, Docker, Proxmox, Burp Suite</p>
+          <p><span class="en">Self-hosted homelab</span><span class="tr">Homelab ortamında yerel servis dağıtımı</span></p>
+          <p>Linux: Ubuntu, Debian, Fedora, Arch, Alpine, Kali, Tails, Qubes OS</p>
+        </div>
+        <div>
+          <h4><span class="en">Core Skills</span><span class="tr">Temel Beceriler</span></h4>
+          <p><span class="en">Data structures, OOP, software development, virtualization</span><span class="tr">Veri yapıları, nesne yönelimli programlama, yazılım geliştirme, sanallaştırma</span></p>
         </div>
         <div>
           <h4><span class="en">Working style</span><span class="tr">Çalışma biçimi</span></h4>
           <p><span class="en">Project management, research, communication, analytical thinking</span><span class="tr">Proje yönetimi, araştırma, iletişim, analitik düşünme</span></p>
-        </div>
-        <div>
-          <h4><span class="en">Security and infrastructure</span><span class="tr">Güvenlik ve altyapı</span></h4>
-          <p><span class="en">Burp Suite, Proxmox, self-hosted homelab</span><span class="tr">Burp Suite, Proxmox, homelab ortamında yerel servis dağıtımı</span></p>
         </div>
       </div>
     </section>
@@ -167,10 +178,16 @@
           <span class="en">Computer Engineering, 3rd year. Instruction is 30% in English. Member of ACM Gazi University.</span>
           <span class="tr">Bilgisayar Mühendisliği, 3. sınıf. Eğitimin %30'u İngilizce. ACM Gazi Üniversitesi üyesi.</span>
         </dd>
+      </dl>
+    </section>
+
+    <section id="achievements">
+      <h2><span class="en">Achievements</span><span class="tr">Başarılar</span></h2>
+      <dl class="edu">
         <dt><span class="en">2019</span><span class="tr">2019</span></dt>
         <dd>
           <strong>Teknofest</strong><br>
-          <span class="en">Participant.</span><span class="tr">Katılımcı.</span>
+          <span class="en">Finalist. Team project: a car programmed with Arduino that slows down when it detects the road stripes that mark a school zone.</span><span class="tr">Finalist. Ekip projesi: okul bölgesini belirten yol çizgilerini algılayınca yavaşlayan, Arduino ile programlanmış bir araç.</span>
         </dd>
       </dl>
     </section>
@@ -191,6 +208,7 @@
     <section id="contact">
       <h2><span class="en">Contact</span><span class="tr">İletişim</span></h2>
       <p>
+        <a href="mailto:buraksuaterman@gmail.com">buraksuaterman@gmail.com</a> ·
         <a href="https://www.linkedin.com/in/burak-suat-erman-276525331">LinkedIn</a> ·
         <a href="https://github.com/suatster">GitHub</a>
       </p>
