@@ -1,41 +1,33 @@
 # Burak Suat Erman
 
-Computer engineering student at Gazi University, looking for an internship or junior software developer role.
+Computer engineering student at Gazi University, graduating in June 2028. I'm looking for an internship or a junior software developer role.
+
+I like building things end to end and learning by writing them: a shell in C, a file integrity checker in Rust, a Reddit scraper in Python, a chatbot web app in TypeScript. I also run a small homelab on Proxmox.
 
 **Portfolio:** https://suatster.github.io/suatster/ (English and Turkish)
+**LinkedIn:** https://www.linkedin.com/in/burak-suat-erman-276525331
 
-[LinkedIn](https://www.linkedin.com/in/burak-suat-erman-276525331) · [GitHub](https://github.com/suatster)
+## What I'm working on
+
+- A GeoClef2025 Kaggle entry for my data science course (CENG313)
+- An integrity checker in Rust, with a Perl companion script planned
+- Notology, an image upload app with two AI chatbots, which I want to deploy on my homelab
+
+## Projects
+
+- [Notology](https://github.com/suatster/notology-ai): web app for uploading images under your own account, with two AI chatbots, one for math and physics and one for venting
+- [Integrity Checker](https://github.com/suatster/integrity-checker): file integrity checker in Rust, built to learn the language
+- [Reddit Scraper](https://github.com/suatster/reddit_scraper): collects Reddit data into MongoDB, written in Python
+- [Torsh](https://github.com/suatster/torsh): a simple shell in C
+- [GeoClef2025](https://github.com/ceng313-2026/GROUP40_CENG313): group data science project for the Kaggle competition
+
+## Tools
+
+**Languages:** TypeScript, JavaScript, Python, Java, C, C#, Rust
+**Web and backend:** Node.js, React, FastAPI
+**Data:** PostgreSQL, MongoDB, SQLite
+**Tooling:** Git, Docker, Linux, Proxmox, Burp Suite
 
 ## About this repository
 
-The source of the portfolio site. Plain HTML, CSS and JavaScript, with no framework and no build step.
-
-```
-index.html            page content, both languages
-css/style.css         styles
-js/main.js            language switch (remembers the choice in localStorage)
-assets/img/           favicon and project screenshots
-```
-
-Each translatable element has an English `.en` and a Turkish `.tr` version in the same markup. The `lang-en` or `lang-tr` class on `<html>` decides which one is shown.
-
-## Run locally
-
-Open `index.html` in a browser, or serve the folder:
-
-```
-python -m http.server 8000
-```
-
-Then visit http://localhost:8000.
-
-## Deploy
-
-The site is static and is served by GitHub Pages from the `main` branch.
-
-1. Push the changes to `main`.
-2. In the repository, open Settings, then Pages.
-3. Under Build and deployment, set Source to "Deploy from a branch", choose branch `main` and folder `/ (root)`, and save.
-4. Wait a minute or two. The site appears at https://suatster.github.io/suatster/.
-
-Every later push to `main` redeploys the site automatically.
+It also holds the source of my portfolio site, which is plain HTML, CSS and JavaScript served by GitHub Pages.
