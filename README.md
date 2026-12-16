@@ -23,9 +23,9 @@ I like building things end to end and learning by writing them: a shell in C, a 
 
 ## Tools
 
-**Languages:** TypeScript, JavaScript, Python, Java, C, C#, Rust
-**Web and backend:** Node.js, React, FastAPI
-**Data:** PostgreSQL, MongoDB, SQLite
+**Languages:** TypeScript, JavaScript, Python, Java, C, C#, Rust  
+**Web and backend:** Node.js, React, FastAPI  
+**Data:** PostgreSQL, MongoDB, SQLite  
 **Tooling:** Git, Docker, Linux, Proxmox, Burp Suite
 
 ## About this repository
